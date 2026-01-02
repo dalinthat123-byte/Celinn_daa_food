@@ -1,0 +1,145 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Lexend;
+}
+.nav-bar {
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    top: 0;
+    
+}
+.ler-ke {
+    align-items: center;
+    background-color: rgb(184, 178, 183);
+    width: 100%;
+    height: 20px;   
+    color:rgb(184, 178, 183);
+}
+.after-ler {
+    width: 100%;
+    height: 50px;
+    border-bottom: 1px solid rgb(150, 149, 149);
+    background-color: white;
+    justify-content: space-between;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    box-shadow: 0px 0px 1px 0px;
+}
+.celinn {
+    margin-left: 50px;
+    font-size: 25px;
+}
+.search {
+    border: 1px solid rgb(134, 133, 133);
+    border-radius: 20px;
+    width: 300px;
+    text-decoration: none;
+    background-color: rgb(237, 237, 239);
+    color: rgb(114, 114, 113);
+    padding: 8px;
+}
+.a {
+    text-decoration: none;
+    margin-left: 20px;
+    margin-top: 20px;
+    color: rgb(114, 114, 113);
+}
+.fa-solid fa-magnifying-glass {
+    margin: 100px;
+}
+.favorite {
+    border: 1px solid rgb(170, 168, 168);
+    width: 120px;
+    border-radius: 15px;
+    padding: 4px;
+}
+.favorite:hover {
+   width: 120px;
+    border-radius: 15px;
+    background-color: rgb(222, 223, 224);
+
+}
+.log {
+     
+    margin-right: 35px;
+}
+.log:hover {
+     width: 165px;
+    border-radius: 15px;
+    background-color: rgb(222, 223, 224);
+
+}
+.krom-ler {
+    border-bottom: 1px solid rgb(124, 123, 123);
+    width: 100%;
+    background-color: white;
+    padding: 9px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 0px 5px 0px rgb(174, 173, 173);
+}
+.popular {
+    margin-left: 30px;
+}
+a {
+    text-decoration: none;
+    color: rgb(176, 55, 158);
+}
+.chinese {
+    margin-right: 40px;
+}
+a:hover {
+    
+    color: rgb(69, 46, 63);
+}
+.article {
+    display: flex;
+    gap: 25 px;
+    margin-top: 100px;
+    padding-top: 20px;
+}
+.card {
+    border: 1px solid rgb(159, 158, 158);
+    width: 250px;
+    border-radius: 8px;
+    padding: 10px;
+    transition: 0.3s;
+    position: relative;  
+}
+.card:hover {
+    box-shadow: 1px 1px 5px rgb(101, 99, 99);
+}
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+.popu {
+    display: flex;
+    gap: 25px;
+    width: 470px;
+    border-radius: 10px;
+}
+.buy {
+    background-color: rgb(241, 155, 189);
+    border: 1px solid rgb(173, 172, 172);
+    padding: 5px;
+    width: 100px;
+    border-radius: 10px;
+    margin: 10px 0px 10px 78px;
+}
+.price {
+    color: red;
+}
+.kard {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.img9 {
+    width: 250px;
+    height: 360px;
+}
+
